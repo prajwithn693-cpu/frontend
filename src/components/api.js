@@ -1,0 +1,1 @@
+export const host = 'https://backend-vcx4.onrender.com/expense'
